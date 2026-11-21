@@ -1,0 +1,20 @@
+# 私人配置 / 凭证（不上传）
+client_id.txt
+app_name.txt
+kook_token.txt
+
+# 运行时生成
+run.log
+dist/
+build/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器
+.idea/
+.vscode/

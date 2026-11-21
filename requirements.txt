@@ -1,0 +1,4 @@
+pypresence>=4.6
+pycaw>=20230407
+pystray>=0.19
+Pillow>=10.0

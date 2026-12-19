@@ -48,7 +48,8 @@ KEEP_STATE_ON_PAUSE = True
 # 行首小图标用 Unicode emoji（Discord 原生渲染），可自行替换
 # 注意：Discord RPC 不支持 \n 换行，details/state 各只能显示一行。
 # 专辑另放在封面悬停提示 large_text 里（鼠标移到封面可见）。
-DETAILS_TEMPLATE = "🎵 {title}"
+# Discord 会自动在听歌状态前加绿色音符，这里不用再加 🎵
+DETAILS_TEMPLATE = "{title}"
 STATE_TEMPLATE = "🎤 {artist}"
 
 # 封面右下角的小角标：波点音乐官方 logo

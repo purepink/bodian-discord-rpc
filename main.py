@@ -112,9 +112,13 @@ def to_discord_cover(url: str) -> str:
 
 def fmt(template: str, song: dict) -> str:
     try:
-        return template.format(**song).strip()[:128] or " "
+        text = template.format(**song).strip()[:128]
     except Exception:
-        return " "
+        text = ""
+    # Discord 要求 details/state 至少 2 个字符，单字歌名(如《她》)会触发错误导致状态卡住
+    if len(text) < 2:
+        text = f"{song.get('title', '')} - {song.get('artist', '')}".strip()
+    return text[:128] if len(text) >= 2 else text + " "
 
 
 def resource_path(name: str) -> str:

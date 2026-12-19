@@ -241,7 +241,7 @@ def main():
 
                 kwargs = dict(
                     activity_type=ActivityType.LISTENING,          # 关键：听歌类型才会显示进度条
-                    status_display_type=StatusDisplayType.NAME,   # 侧边栏显示 "正在收听 波点音乐"，卡片内显示带图标详情
+                    status_display_type=StatusDisplayType.DETAILS,  # 名字下方直接显示 details（🎵 歌名），对标 NetEase 那种效果
                     name=config.APP_NAME,
                     details=fmt(config.DETAILS_TEMPLATE, song),
                     state=fmt(config.STATE_TEMPLATE, song),
